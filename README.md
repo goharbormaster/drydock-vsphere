@@ -1,5 +1,7 @@
 # vSphere Drydock
 
+<a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-0-orange.svg?style=flat-square" alt="All Contributors"></a>
+
 Provisions Kubernetes nodes as VMware vSphere virtual machines via the vCenter/ESXi API (govmomi): clone from a template VM, reconfigure CPU/memory/NICs/disks, power control, guest-IP discovery via VMware Tools.
 
 The deploy form's **template** is a template VM's name or inventory path; clones land powered off, get reconfigured, then powered on.
@@ -65,3 +67,16 @@ Per-node field: `network` (port group for this NIC — comma-separated list rota
 ## Build & install
 
 Built by `cmd/tools/buildplugins` into `plugins/drydocks/<os>/<arch>/vsphere.hdp` (+ this README as `vsphere.md`) like every plugin, or upload the binary in the Drydocks view / `harbormaster drydock install`. The plugin is pure Go (govmomi) and cross-compiles with `CGO_ENABLED=0`.
+
+
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
